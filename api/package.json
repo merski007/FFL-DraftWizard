@@ -1,0 +1,17 @@
+{
+  "name": "ffl-draftwizard-api",
+  "version": "1.0.0",
+  "description": "Azure Functions API gateway for FFL Draft Wizard. Bridges the React frontend to the fantasy-football-mcp-public MCP server (Yahoo Fantasy Sports data) and Cosmos DB (rankings cache + mock draft persistence).",
+  "main": "index.js",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.0.0",
+    "@azure/identity": "^4.0.1",
+    "@azure/keyvault-secrets": "^4.8.0",
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {}
+}

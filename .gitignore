@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+package-lock.json.bak
+
+# Build output
+dist/
+build/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+local.settings.json
+appsettings.Development.json
+
+# Azure Functions
+api/bin/
+api/obj/
+api/.azure/
+
+# Azure Static Web Apps CLI
+.swa/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tmp
+coverage/

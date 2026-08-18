@@ -1,0 +1,924 @@
+{
+  "asOf": "2025-08-01",
+  "note": "Seed/example rankings for local development and offline mock drafts. Not official Yahoo data - live drafts use ff_get_draft_rankings via the MCP server. Regenerate or replace before relying on this for real draft decisions.",
+  "players": [
+    {
+      "rank": 1,
+      "name": "Ja'Marr Chase",
+      "position": "WR",
+      "team": "CIN",
+      "bye": 10,
+      "adp": 0.6512760089697464,
+      "tier": 1
+    },
+    {
+      "rank": 2,
+      "name": "Bijan Robinson",
+      "position": "RB",
+      "team": "ATL",
+      "bye": 5,
+      "adp": 2.5922544797347826,
+      "tier": 1
+    },
+    {
+      "rank": 3,
+      "name": "Jahmyr Gibbs",
+      "position": "RB",
+      "team": "DET",
+      "bye": 8,
+      "adp": 2.320947768251483,
+      "tier": 1
+    },
+    {
+      "rank": 4,
+      "name": "Justin Jefferson",
+      "position": "WR",
+      "team": "MIN",
+      "bye": 6,
+      "adp": 3.3210350683144103,
+      "tier": 1
+    },
+    {
+      "rank": 5,
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "team": "PHI",
+      "bye": 9,
+      "adp": 5.183081797716991,
+      "tier": 1
+    },
+    {
+      "rank": 6,
+      "name": "Malik Nabers",
+      "position": "WR",
+      "team": "NYG",
+      "bye": 14,
+      "adp": 6.5702788437127815,
+      "tier": 1
+    },
+    {
+      "rank": 7,
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "bye": 10,
+      "adp": 6.765614836643918,
+      "tier": 1
+    },
+    {
+      "rank": 8,
+      "name": "Puka Nacua",
+      "position": "WR",
+      "team": "LAR",
+      "bye": 8,
+      "adp": 8.367605334193916,
+      "tier": 1
+    },
+    {
+      "rank": 9,
+      "name": "Ashton Jeanty",
+      "position": "RB",
+      "team": "LV",
+      "bye": 8,
+      "adp": 8.7860762529851,
+      "tier": 1
+    },
+    {
+      "rank": 10,
+      "name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "team": "DET",
+      "bye": 8,
+      "adp": 9.565210130094714,
+      "tier": 1
+    },
+    {
+      "rank": 11,
+      "name": "Christian McCaffrey",
+      "position": "RB",
+      "team": "SF",
+      "bye": 14,
+      "adp": 11.724071547257566,
+      "tier": 1
+    },
+    {
+      "rank": 12,
+      "name": "De'Von Achane",
+      "position": "RB",
+      "team": "MIA",
+      "bye": 12,
+      "adp": 12.596825153226538,
+      "tier": 1
+    },
+    {
+      "rank": 13,
+      "name": "Brian Thomas Jr.",
+      "position": "WR",
+      "team": "JAC",
+      "bye": 8,
+      "adp": 13.180435866477055,
+      "tier": 2
+    },
+    {
+      "rank": 14,
+      "name": "Drake London",
+      "position": "WR",
+      "team": "ATL",
+      "bye": 5,
+      "adp": 14.350167528372909,
+      "tier": 2
+    },
+    {
+      "rank": 15,
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "team": "GB",
+      "bye": 5,
+      "adp": 15.249412279294338,
+      "tier": 2
+    },
+    {
+      "rank": 16,
+      "name": "Derrick Henry",
+      "position": "RB",
+      "team": "BAL",
+      "bye": 7,
+      "adp": 15.724775538079655,
+      "tier": 2
+    },
+    {
+      "rank": 17,
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "ARI",
+      "bye": 8,
+      "adp": 16.440750096297712,
+      "tier": 2
+    },
+    {
+      "rank": 18,
+      "name": "Nico Collins",
+      "position": "WR",
+      "team": "HOU",
+      "bye": 6,
+      "adp": 18.358600938266203,
+      "tier": 2
+    },
+    {
+      "rank": 19,
+      "name": "DJ Moore",
+      "position": "WR",
+      "team": "CHI",
+      "bye": 5,
+      "adp": 19.58371296394303,
+      "tier": 2
+    },
+    {
+      "rank": 20,
+      "name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "bye": 8,
+      "adp": 20.706735905858196,
+      "tier": 2
+    },
+    {
+      "rank": 21,
+      "name": "DK Metcalf",
+      "position": "WR",
+      "team": "PIT",
+      "bye": 5,
+      "adp": 20.875955243949836,
+      "tier": 2
+    },
+    {
+      "rank": 22,
+      "name": "Breece Hall",
+      "position": "RB",
+      "team": "NYJ",
+      "bye": 9,
+      "adp": 21.72296174076273,
+      "tier": 2
+    },
+    {
+      "rank": 23,
+      "name": "Ladd McConkey",
+      "position": "WR",
+      "team": "LAC",
+      "bye": 12,
+      "adp": 22.76472957644527,
+      "tier": 2
+    },
+    {
+      "rank": 24,
+      "name": "Chase Brown",
+      "position": "RB",
+      "team": "CIN",
+      "bye": 10,
+      "adp": 24.488753347682405,
+      "tier": 2
+    },
+    {
+      "rank": 25,
+      "name": "A.J. Brown",
+      "position": "WR",
+      "team": "PHI",
+      "bye": 9,
+      "adp": 24.759682981042367,
+      "tier": 3
+    },
+    {
+      "rank": 26,
+      "name": "Kyren Williams",
+      "position": "RB",
+      "team": "LAR",
+      "bye": 8,
+      "adp": 25.776326452573855,
+      "tier": 2
+    },
+    {
+      "rank": 27,
+      "name": "Jonathan Taylor",
+      "position": "RB",
+      "team": "IND",
+      "bye": 11,
+      "adp": 26.62980818375394,
+      "tier": 2
+    },
+    {
+      "rank": 28,
+      "name": "Tyreek Hill",
+      "position": "WR",
+      "team": "MIA",
+      "bye": 12,
+      "adp": 27.524798253484427,
+      "tier": 3
+    },
+    {
+      "rank": 29,
+      "name": "Davante Adams",
+      "position": "WR",
+      "team": "LAR",
+      "bye": 8,
+      "adp": 28.47869788753033,
+      "tier": 3
+    },
+    {
+      "rank": 30,
+      "name": "Mike Evans",
+      "position": "WR",
+      "team": "TB",
+      "bye": 9,
+      "adp": 30.215305151444902,
+      "tier": 3
+    },
+    {
+      "rank": 31,
+      "name": "Garrett Wilson",
+      "position": "WR",
+      "team": "NYJ",
+      "bye": 9,
+      "adp": 30.38371877378218,
+      "tier": 3
+    },
+    {
+      "rank": 32,
+      "name": "Chris Olave",
+      "position": "WR",
+      "team": "NO",
+      "bye": 11,
+      "adp": 31.922455683811002,
+      "tier": 3
+    },
+    {
+      "rank": 33,
+      "name": "Tee Higgins",
+      "position": "WR",
+      "team": "CIN",
+      "bye": 10,
+      "adp": 33.433083178940585,
+      "tier": 3
+    },
+    {
+      "rank": 34,
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "bye": 8,
+      "adp": 33.67093711880501,
+      "tier": 3
+    },
+    {
+      "rank": 35,
+      "name": "Rashee Rice",
+      "position": "WR",
+      "team": "KC",
+      "bye": 10,
+      "adp": 34.47982180004297,
+      "tier": 3
+    },
+    {
+      "rank": 36,
+      "name": "Jaylen Waddle",
+      "position": "WR",
+      "team": "MIA",
+      "bye": 12,
+      "adp": 36.042250318354036,
+      "tier": 3
+    },
+    {
+      "rank": 37,
+      "name": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
+      "bye": 10,
+      "adp": 36.755476229555335,
+      "tier": 4
+    },
+    {
+      "rank": 38,
+      "name": "Brandon Aiyuk",
+      "position": "WR",
+      "team": "SF",
+      "bye": 14,
+      "adp": 37.29994896377847,
+      "tier": 4
+    },
+    {
+      "rank": 39,
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "team": "DEN",
+      "bye": 12,
+      "adp": 39.25138877994405,
+      "tier": 4
+    },
+    {
+      "rank": 40,
+      "name": "Calvin Ridley",
+      "position": "WR",
+      "team": "TEN",
+      "bye": 10,
+      "adp": 40.374063035737954,
+      "tier": 4
+    },
+    {
+      "rank": 41,
+      "name": "Terry McLaurin",
+      "position": "WR",
+      "team": "WAS",
+      "bye": 12,
+      "adp": 41.63980626501623,
+      "tier": 4
+    },
+    {
+      "rank": 42,
+      "name": "Zay Flowers",
+      "position": "WR",
+      "team": "BAL",
+      "bye": 7,
+      "adp": 41.931375351746375,
+      "tier": 4
+    },
+    {
+      "rank": 43,
+      "name": "Kenneth Walker III",
+      "position": "RB",
+      "team": "SEA",
+      "bye": 8,
+      "adp": 42.72358008404484,
+      "tier": 2
+    },
+    {
+      "rank": 44,
+      "name": "Alvin Kamara",
+      "position": "RB",
+      "team": "NO",
+      "bye": 11,
+      "adp": 43.74015268071626,
+      "tier": 2
+    },
+    {
+      "rank": 45,
+      "name": "Aaron Jones",
+      "position": "RB",
+      "team": "MIN",
+      "bye": 6,
+      "adp": 44.89478309650199,
+      "tier": 3
+    },
+    {
+      "rank": 46,
+      "name": "James Cook",
+      "position": "RB",
+      "team": "BUF",
+      "bye": 7,
+      "adp": 46.53939918542901,
+      "tier": 3
+    },
+    {
+      "rank": 47,
+      "name": "Rachaad White",
+      "position": "RB",
+      "team": "TB",
+      "bye": 9,
+      "adp": 47.611952487234085,
+      "tier": 3
+    },
+    {
+      "rank": 48,
+      "name": "Tony Pollard",
+      "position": "RB",
+      "team": "TEN",
+      "bye": 10,
+      "adp": 48.388652794644166,
+      "tier": 3
+    },
+    {
+      "rank": 49,
+      "name": "Najee Harris",
+      "position": "RB",
+      "team": "LAC",
+      "bye": 12,
+      "adp": 49.19298414149878,
+      "tier": 3
+    },
+    {
+      "rank": 50,
+      "name": "Joe Mixon",
+      "position": "RB",
+      "team": "HOU",
+      "bye": 6,
+      "adp": 49.90101755617259,
+      "tier": 3
+    },
+    {
+      "rank": 51,
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "KC",
+      "bye": 10,
+      "adp": 50.89468174563639,
+      "tier": 3
+    },
+    {
+      "rank": 52,
+      "name": "Travis Etienne",
+      "position": "RB",
+      "team": "JAC",
+      "bye": 8,
+      "adp": 51.940660677449905,
+      "tier": 3
+    },
+    {
+      "rank": 53,
+      "name": "Brian Robinson Jr.",
+      "position": "RB",
+      "team": "WAS",
+      "bye": 12,
+      "adp": 53.38225785286228,
+      "tier": 3
+    },
+    {
+      "rank": 54,
+      "name": "Javonte Williams",
+      "position": "RB",
+      "team": "DAL",
+      "bye": 10,
+      "adp": 53.85094603693209,
+      "tier": 3
+    },
+    {
+      "rank": 55,
+      "name": "D'Andre Swift",
+      "position": "RB",
+      "team": "CHI",
+      "bye": 5,
+      "adp": 54.858277574451634,
+      "tier": 4
+    },
+    {
+      "rank": 56,
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "team": "CAR",
+      "bye": 14,
+      "adp": 56.199813420377644,
+      "tier": 4
+    },
+    {
+      "rank": 57,
+      "name": "Tyjae Spears",
+      "position": "RB",
+      "team": "TEN",
+      "bye": 10,
+      "adp": 57.696358001141014,
+      "tier": 4
+    },
+    {
+      "rank": 58,
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "team": "PIT",
+      "bye": 5,
+      "adp": 57.3186156224374,
+      "tier": 4
+    },
+    {
+      "rank": 59,
+      "name": "Josh Allen",
+      "position": "QB",
+      "team": "BUF",
+      "bye": 7,
+      "adp": 58.69552451842007,
+      "tier": 1
+    },
+    {
+      "rank": 60,
+      "name": "Lamar Jackson",
+      "position": "QB",
+      "team": "BAL",
+      "bye": 7,
+      "adp": 59.53155871645618,
+      "tier": 1
+    },
+    {
+      "rank": 61,
+      "name": "Patrick Mahomes",
+      "position": "QB",
+      "team": "KC",
+      "bye": 10,
+      "adp": 61.738583715192036,
+      "tier": 1
+    },
+    {
+      "rank": 62,
+      "name": "Jayden Daniels",
+      "position": "QB",
+      "team": "WAS",
+      "bye": 12,
+      "adp": 61.932446371627464,
+      "tier": 2
+    },
+    {
+      "rank": 63,
+      "name": "Jalen Hurts",
+      "position": "QB",
+      "team": "PHI",
+      "bye": 9,
+      "adp": 63.40704744615644,
+      "tier": 2
+    },
+    {
+      "rank": 64,
+      "name": "Joe Burrow",
+      "position": "QB",
+      "team": "CIN",
+      "bye": 10,
+      "adp": 64.14527955590428,
+      "tier": 2
+    },
+    {
+      "rank": 65,
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "team": "HOU",
+      "bye": 6,
+      "adp": 65.270286436887,
+      "tier": 2
+    },
+    {
+      "rank": 66,
+      "name": "Anthony Richardson",
+      "position": "QB",
+      "team": "IND",
+      "bye": 11,
+      "adp": 65.37166440383152,
+      "tier": 2
+    },
+    {
+      "rank": 67,
+      "name": "Kyler Murray",
+      "position": "QB",
+      "team": "ARI",
+      "bye": 8,
+      "adp": 66.8258525454267,
+      "tier": 3
+    },
+    {
+      "rank": 68,
+      "name": "Dak Prescott",
+      "position": "QB",
+      "team": "DAL",
+      "bye": 10,
+      "adp": 67.95873815830234,
+      "tier": 3
+    },
+    {
+      "rank": 69,
+      "name": "Justin Herbert",
+      "position": "QB",
+      "team": "LAC",
+      "bye": 12,
+      "adp": 69.08924470856114,
+      "tier": 3
+    },
+    {
+      "rank": 70,
+      "name": "Brock Purdy",
+      "position": "QB",
+      "team": "SF",
+      "bye": 14,
+      "adp": 69.71640283824433,
+      "tier": 3
+    },
+    {
+      "rank": 71,
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "team": "TB",
+      "bye": 9,
+      "adp": 71.67376432360938,
+      "tier": 3
+    },
+    {
+      "rank": 72,
+      "name": "Jordan Love",
+      "position": "QB",
+      "team": "GB",
+      "bye": 5,
+      "adp": 72.35754275348516,
+      "tier": 3
+    },
+    {
+      "rank": 73,
+      "name": "Trevor Lawrence",
+      "position": "QB",
+      "team": "JAC",
+      "bye": 8,
+      "adp": 72.28274749948088,
+      "tier": 4
+    },
+    {
+      "rank": 74,
+      "name": "Bo Nix",
+      "position": "QB",
+      "team": "DEN",
+      "bye": 12,
+      "adp": 73.53952274423497,
+      "tier": 4
+    },
+    {
+      "rank": 75,
+      "name": "Caleb Williams",
+      "position": "QB",
+      "team": "CHI",
+      "bye": 5,
+      "adp": 74.60806900953668,
+      "tier": 4
+    },
+    {
+      "rank": 76,
+      "name": "Jared Goff",
+      "position": "QB",
+      "team": "DET",
+      "bye": 8,
+      "adp": 75.80147331749427,
+      "tier": 4
+    },
+    {
+      "rank": 77,
+      "name": "Trey McBride",
+      "position": "TE",
+      "team": "ARI",
+      "bye": 8,
+      "adp": 76.5590969341072,
+      "tier": 1
+    },
+    {
+      "rank": 78,
+      "name": "Sam LaPorta",
+      "position": "TE",
+      "team": "DET",
+      "bye": 8,
+      "adp": 78.17399042246534,
+      "tier": 1
+    },
+    {
+      "rank": 79,
+      "name": "Brock Bowers",
+      "position": "TE",
+      "team": "LV",
+      "bye": 8,
+      "adp": 78.30838768966295,
+      "tier": 1
+    },
+    {
+      "rank": 80,
+      "name": "George Kittle",
+      "position": "TE",
+      "team": "SF",
+      "bye": 14,
+      "adp": 80.61923220607933,
+      "tier": 2
+    },
+    {
+      "rank": 81,
+      "name": "Travis Kelce",
+      "position": "TE",
+      "team": "KC",
+      "bye": 10,
+      "adp": 80.95419012228741,
+      "tier": 2
+    },
+    {
+      "rank": 82,
+      "name": "Mark Andrews",
+      "position": "TE",
+      "team": "BAL",
+      "bye": 7,
+      "adp": 81.79386451280602,
+      "tier": 2
+    },
+    {
+      "rank": 83,
+      "name": "Evan Engram",
+      "position": "TE",
+      "team": "DEN",
+      "bye": 12,
+      "adp": 83.46821980208054,
+      "tier": 2
+    },
+    {
+      "rank": 84,
+      "name": "David Njoku",
+      "position": "TE",
+      "team": "CLE",
+      "bye": 9,
+      "adp": 84.05739982818304,
+      "tier": 3
+    },
+    {
+      "rank": 85,
+      "name": "Dalton Kincaid",
+      "position": "TE",
+      "team": "BUF",
+      "bye": 7,
+      "adp": 84.49081613442002,
+      "tier": 3
+    },
+    {
+      "rank": 86,
+      "name": "Kyle Pitts",
+      "position": "TE",
+      "team": "ATL",
+      "bye": 5,
+      "adp": 86.28944809481462,
+      "tier": 3
+    },
+    {
+      "rank": 87,
+      "name": "Jake Ferguson",
+      "position": "TE",
+      "team": "DAL",
+      "bye": 10,
+      "adp": 87.04684051091716,
+      "tier": 3
+    },
+    {
+      "rank": 88,
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "team": "PHI",
+      "bye": 9,
+      "adp": 87.85123079643856,
+      "tier": 3
+    },
+    {
+      "rank": 89,
+      "name": "Justin Tucker",
+      "position": "K",
+      "team": "BAL",
+      "bye": 7,
+      "adp": 88.66618114411476,
+      "tier": 1
+    },
+    {
+      "rank": 90,
+      "name": "Brandon Aubrey",
+      "position": "K",
+      "team": "DAL",
+      "bye": 10,
+      "adp": 89.67419411194987,
+      "tier": 1
+    },
+    {
+      "rank": 91,
+      "name": "Harrison Butker",
+      "position": "K",
+      "team": "KC",
+      "bye": 10,
+      "adp": 91.67562555999642,
+      "tier": 1
+    },
+    {
+      "rank": 92,
+      "name": "Jake Moody",
+      "position": "K",
+      "team": "SF",
+      "bye": 14,
+      "adp": 92.3763451243757,
+      "tier": 1
+    },
+    {
+      "rank": 93,
+      "name": "Jake Elliott",
+      "position": "K",
+      "team": "PHI",
+      "bye": 9,
+      "adp": 92.89026320599585,
+      "tier": 2
+    },
+    {
+      "rank": 94,
+      "name": "Chris Boswell",
+      "position": "K",
+      "team": "PIT",
+      "bye": 5,
+      "adp": 93.65373180731791,
+      "tier": 2
+    },
+    {
+      "rank": 95,
+      "name": "49ers",
+      "position": "DEF",
+      "team": "SF",
+      "bye": 14,
+      "adp": 94.82042723030605,
+      "tier": 1
+    },
+    {
+      "rank": 96,
+      "name": "Cowboys",
+      "position": "DEF",
+      "team": "DAL",
+      "bye": 10,
+      "adp": 96.6429335084009,
+      "tier": 1
+    },
+    {
+      "rank": 97,
+      "name": "Ravens",
+      "position": "DEF",
+      "team": "BAL",
+      "bye": 7,
+      "adp": 97.68622877774186,
+      "tier": 1
+    },
+    {
+      "rank": 98,
+      "name": "Jets",
+      "position": "DEF",
+      "team": "NYJ",
+      "bye": 9,
+      "adp": 97.71081036376633,
+      "tier": 1
+    },
+    {
+      "rank": 99,
+      "name": "Steelers",
+      "position": "DEF",
+      "team": "PIT",
+      "bye": 5,
+      "adp": 99.32362193743334,
+      "tier": 2
+    },
+    {
+      "rank": 100,
+      "name": "Bills",
+      "position": "DEF",
+      "team": "BUF",
+      "bye": 7,
+      "adp": 99.41689471567304,
+      "tier": 2
+    },
+    {
+      "rank": 101,
+      "name": "Eagles",
+      "position": "DEF",
+      "team": "PHI",
+      "bye": 9,
+      "adp": 101.69912732118061,
+      "tier": 2
+    },
+    {
+      "rank": 102,
+      "name": "Dolphins",
+      "position": "DEF",
+      "team": "MIA",
+      "bye": 12,
+      "adp": 101.50615610225191,
+      "tier": 2
+    }
+  ]
+}
