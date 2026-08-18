@@ -13,6 +13,16 @@ Streamable HTTP - it never sees your Yahoo credentials.
 3. Redirect URI: `https://localhost:8000/callback` (matches the MCP server's default; update if you change `YAHOO_CALLBACK_PORT`).
 4. API Permissions: enable **Fantasy Sports** (Read).
 5. Note the **Consumer Key** (`YAHOO_CLIENT_ID`) and **Consumer Secret** (`YAHOO_CLIENT_SECRET`).
+6. **Important:** Yahoo no longer self-serve provisions Fantasy Sports API
+   access for new apps, even if "Fantasy Sports" shows as enabled in the app
+   dashboard. If `ff_get_leagues` (or any league call) returns
+   `oauth_problem=additional_authorization_required`, you must apply for
+   access separately at <https://sports.yahoo.com/developer/access/> and
+   include your existing Client ID so approval is attached to the app you
+   already created. This is a manual Yahoo review step, not a token/config
+   problem - re-running the OAuth flow or refreshing tokens will not fix it.
+   Until it's approved, the app runs fine in offline/seed-data mode (Mock
+   Draft, Player Rankings) but live league features will return this error.
 
 > If you skip this step, the app still works in a limited "offline" mode:
 > Mock Draft and Player Rankings use the bundled seed dataset
